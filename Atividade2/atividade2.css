@@ -1,0 +1,55 @@
+#div_azul{
+    position: absolute; 
+    left: 300px; 
+    top: 15px; 
+    width: 140px;
+    height: 115px;
+    text-align: center;
+    background-color: blue;
+    z-index: 1;
+}
+
+#div_vermelha {
+    position: absolute; 
+    left: 440px; 
+    top: 15px; 
+    width: 800px;
+    height: 115px;
+    text-align: center;
+    background-color: red;
+    z-index: 1;
+}
+
+#div_verde {
+    position: absolute; 
+    left: 300px; 
+    top: 130px; 
+    width: 940px;
+    height: 40px;
+    text-align: center;
+    background-color: rgb(3, 187, 3);
+    z-index: 1;
+}
+
+#div_amarela {
+    position: absolute; 
+    left: 300px; 
+    top: 170px; 
+    width: 922px;
+    height: 460px;
+    text-align: center;
+    background-color: yellow;
+    border: 9px solid red;
+    z-index: 1;
+}
+
+#div_cinza {
+    position: absolute; 
+    left: 300px; 
+    top: 647px; 
+    width: 940px;
+    height: 40px;
+    text-align: center;
+    background-color: grey;
+    z-index: 1;
+}

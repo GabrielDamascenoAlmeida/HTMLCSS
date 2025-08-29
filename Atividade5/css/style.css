@@ -1,0 +1,117 @@
+* {
+    margin: 0;
+    border: 0;
+    padding: 0;
+}
+
+main {
+    position: relative;
+    width: 90%;
+    height: 800px;
+    background-color: aquamarine;
+    margin: auto;
+    font-size: 40px;
+    color: #fff;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-align: center;
+}
+
+#header1 {
+    position: relative;
+    background-color: black;
+    width: 100%;
+    height: 120px;
+    display: flex; /*Ativa o recurso de alinhamento no componente*/
+    flex-direction: row; /*Alinhamento em linha ou coluna*/
+    align-items: center; /*Alinhamento vertical*/
+    justify-content: center; /*Alinhamento horizontal*/
+}
+
+#nav1 {
+    position: relative;
+    background-color: rgb(16, 12, 105);
+    width: 100%;
+    height: 45px;
+    display: flex; /*Ativa o recurso de alinhamento no componente*/
+    justify-content: left;
+}
+
+#nav2 {
+    position: relative;
+    background-color: rgb(249, 228, 135);
+    width: 15%;
+    height: 635px;
+    float: left;
+}
+
+section {
+    position: relative;
+    background-color: pink;
+    width: 70%;
+    height: 635px;
+    float: left;
+}
+
+#header2 {
+    position: relative;
+    color: black;
+    background-color: #fff;
+    width: 96%;
+    margin: auto;
+}
+
+#brown-div {
+    position: relative;
+    background-color: darkgoldenrod;
+    width: 96%;
+    height: 230px;
+    margin: auto;
+    margin-top: 10px;
+}
+
+#p {
+    position: relative;
+    text-align: left;
+    font-size: small;
+    color: black;
+    background-color:cadetblue;
+    width: 96%;
+    height: 110px;
+    margin: auto;
+    margin-top: 10px;
+}
+
+.gray-div{
+    position: relative;
+    /* background-color: #fff; */
+    width: 96%;
+    height: 160px;
+    margin: auto;
+    margin-top: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.divcinza {
+    position: relative;
+    background-color: gray;
+    width: 32%;
+    
+}
+
+aside {
+    position: relative;
+    background-color: rgb(223, 38, 226);
+    width: 15%;
+    height: 635px;
+    float: left;
+}
+
+footer {
+    position:relative;
+    width: 100%;
+    height: 55px;
+    background-color: black;
+    clear: left;
+
+}
