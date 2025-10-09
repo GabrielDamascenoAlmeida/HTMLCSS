@@ -1,0 +1,261 @@
+* {
+    border: 0;
+    margin: 0;
+    padding: 0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+main {
+    position: relative;
+    width: 85%;
+    height: 1700px;
+    margin: auto;
+    background-color: #c67171;
+    color: white;
+}
+
+header {
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+    width: 100%;
+    height: 190px;
+    background-image: url(./img/vista-da-guitarra-na-loja-de-instrumentos-musicais.jpg);
+    background-size: cover;
+    font-size: 15px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 130px;
+    margin-right: 78px;
+    width: 39%;
+    height: 40px;
+    background-color: rgb(236, 236, 236);
+}
+
+nav a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    color: black;
+    height: 31px;
+    width: 17%;
+}
+
+nav a:hover {
+    background-color: #3ec3c2;
+}
+
+#section1 {
+    position: relative;
+    width: 100%;
+    height: 350px;
+    background-color: #ba1211;
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+
+}
+
+#div-container1 {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    margin: auto;
+    width: 90%;
+    height: 270px;
+    /* background-color: #b3ea1d; */
+   margin-top: 20px;
+}
+
+.pink-div {
+    position: relative;
+    width: 47%;
+    min-height: 270px;
+    height: auto;
+    background-color: #ba8a8a;    
+}
+
+#texto {
+    overflow-y: scroll;
+    scrollbar-width: none;
+}
+
+.pink-div h2 {
+    margin-left: 27px;
+    margin-top: 15px;
+}
+
+.pink-div p {
+    width: 79%;
+    margin-top: 20px;
+    margin-left: 27px;
+}
+
+#div-imagem {
+    width: 100%;
+    height: 100%;
+}
+
+#section2 {
+    position: relative;
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    height: 350px;
+    background-color: #def7f6;
+    margin-top: 15px;
+}
+
+#div-container2 {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    width: 90%;
+    height: 290px;
+    margin: auto;
+}
+
+.white-div {
+    position: relative;
+    width: 20%;
+    height: 310px;
+    background-color: white;
+    color: black;
+    border-radius: 8px;
+    text-align: center;
+    overflow-y: scroll;
+    scrollbar-width: none;
+}
+
+.classico {
+    margin-top: 10px;
+    width: 60%;
+    height: 180px;
+}
+
+
+#section3 {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    height: 350px;
+    background-color: #ffff00;
+    margin-bottom: 15px;
+    margin-top: 15px;
+}
+
+#div-container3 {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    width: 90%;
+    height: 290px;
+    margin: auto;
+    margin-top: 15px;
+}
+
+#darkblue-div {
+    position: relative;
+    width: 45%;
+    height: 300px;
+    background-color: #191973;
+}
+
+#skyblue-div {
+    position: relative;
+    width: 45%;
+    height: 300px;
+    background-color: #3ec3c2;
+}
+
+footer {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    width: 100%;
+    height: 140px;
+}
+
+footer img {
+    width: 35px;
+    height: 35px;
+    padding: 10px;
+}
+
+.cadastro-pedido {
+    color: black;
+    width: 49%;
+    margin-left: 20px;
+}
+
+.cadastro-pedido form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    height: 350px;
+}
+
+#section4 {
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    width: 99%;
+    height: 350px;
+    background-color: white;
+    margin-bottom: 15px;
+}
+
+#section4 input {
+    border: 1px solid black;
+    border-radius: 3px;
+}
+
+#pedido {
+    border: 1px solid black;
+    border-radius: 3px; 
+    width: 30%;
+    height: 150px;
+}
+
+.input {
+    height: 35px;
+    width: 60%;
+}
+
+#enviar {
+    width: 55%;
+    height: 40px;
+    border: 1px solid black;
+    border-radius: 3px; 
+}
+
+.redes {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 49%;
+    height: 350px;
+    color: #262686;
+}
+
+.redes div {
+    display: flex;
+    gap: 6px;
+    margin-top: 20px;
+}
+
+.redes img {
+    width: 80%;
+    height: 80px;
+}
